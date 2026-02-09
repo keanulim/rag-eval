@@ -1,0 +1,23 @@
+[project]
+name = "rag-eval-suite"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.4.1",
+    "deepeval>=3.8.4",
+    "google>=3.0.0",
+    "google-genai>=1.62.0",
+    "google-generativeai>=0.8.6",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.9",
+    "langchain-google-genai>=4.2.0",
+    "langchain-pinecone>=0.2.13",
+    "langchain-text-splitters>=1.1.0",
+    "openai>=2.17.0",
+    "pymupdf>=1.26.7",
+    "pypdf>=6.6.2",
+    "streamlit>=1.54.0",
+    "tiktoken>=0.12.0",
+]
